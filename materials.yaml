@@ -1,0 +1,8 @@
+default:
+  model: delany_bazley
+  sigma: 25000
+
+glass:
+  model: table_mag
+  bands: [125, 250, 500, 1000, 2000, 4000, 8000]
+  mag:   [0.98, 0.98, 0.98, 0.97, 0.96, 0.95, 0.94]
